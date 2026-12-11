@@ -6,7 +6,7 @@ melonDS aims at providing fast and accurate Nintendo DS emulation.
 
 ### License
 
-GPLv3
+GPL-3.0-or-later
 
 ### Icon
 

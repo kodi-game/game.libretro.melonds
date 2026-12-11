@@ -17,7 +17,7 @@
 		<libretro_core>melonds_libretro</libretro_core>
 	</extension>
 	<extension point="xbmc.addon.metadata">
-		<license>GPLv3</license>
+		<license>GPL-3.0-or-later</license>
 		<platform>@PLATFORM@</platform>
 		<source>https://github.com/kodi-game/game.libretro.melonds</source>
 		<assets>
