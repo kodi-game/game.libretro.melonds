@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.melonds\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2019-08-03 21:30i\n"
-"PO-Revision-Date: 2026-12-18 11:48+0000\n"
+"PO-Revision-Date: 2026-12-18 18:02+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-melonds/es_es/>\n"
 "Language: es_es\n"
@@ -27,7 +27,7 @@ msgstr "El objetivo de melonDS es proporcionar una emulación de Nintendo DS rá
 
 msgctxt "#30001"
 msgid "Console Mode"
-msgstr "Modo Consola"
+msgstr "Modo de Consola"
 
 msgctxt "#30002"
 msgid "Boot Game Directly"
@@ -51,7 +51,7 @@ msgstr "Activar Tarjeta SD de la DSi"
 
 msgctxt "#30007"
 msgid "Threaded Software Renderer"
-msgstr "Software Renderizador por Hilos"
+msgstr "Renderizador por Software Multihilo"
 
 msgctxt "#30008"
 msgid "OpenGL Renderer (Restart)"
@@ -63,7 +63,7 @@ msgstr "Resolución Interna OpenGL"
 
 msgctxt "#30010"
 msgid "OpenGL Improved Polygon Splitting"
-msgstr "División de Polígonos OpenGL Mejorada"
+msgstr "División Mejorada de Polígonos OpenGL"
 
 msgctxt "#30011"
 msgid "OpenGL Filtering"
@@ -87,7 +87,7 @@ msgstr "Modo Táctil"
 
 msgctxt "#30016"
 msgid "Swap Screen Mode"
-msgstr "Cambiar Modo de Pantalla"
+msgstr "Modo de Intercambio de Pantallas"
 
 msgctxt "#30017"
 msgid "Screen Layout"
@@ -103,7 +103,7 @@ msgstr "Modo Híbrido en Pantalla Pequeña"
 
 msgctxt "#30020"
 msgid "Hybrid Ratio (OpenGL Only)"
-msgstr "Relación Híbrida (sólo OpenGL)"
+msgstr "Proporción Híbrida (Solo OpenGL)"
 
 msgctxt "#30021"
 msgid "JIT Enable (Restart)"
@@ -115,7 +115,7 @@ msgstr "Tamaño de Bloque JIT"
 
 msgctxt "#30023"
 msgid "JIT Branch Optimisations"
-msgstr "Optimización Ramificaciones JIT"
+msgstr "Optimizaciones de Ramas JIT"
 
 msgctxt "#30024"
 msgid "JIT Literal Optimisations"
@@ -135,95 +135,95 @@ msgstr "Cambia los ajustes del sistema."
 
 msgctxt "#30028"
 msgid "Choose if the core should boot the game directly or if it should boot to the DS menu instead (BIOS and firmware files required)."
-msgstr ""
+msgstr "Elige si el núcleo arranca el juego directamente o si arranca en el menú de la DS (requiere los archivos de BIOS y firmware)."
 
 msgctxt "#30029"
 msgid "Use language and username from the DS firmware. When disabled or if firmware file was not found, the username will be provided by the Libretro frontend, if it's empty it will default to 'melonDS'."
-msgstr ""
+msgstr "Usa el idioma y el nombre de usuario del firmware de la DS. Si está desactivado o no se encuentra el archivo de firmware, el nombre de usuario lo proporciona el frontend de Libretro; si está vacío, se usa 'melonDS' por defecto."
 
 msgctxt "#30030"
 msgid "Selected language will be used if 'Use Firmware Settings' is disabled or if firmware file was not found."
-msgstr ""
+msgstr "El idioma seleccionado se usa si 'Utilizar la Configuración del Firmware' está desactivado o si no se encuentra el archivo de firmware."
 
 msgctxt "#30031"
 msgid "Video"
-msgstr ""
+msgstr "Vídeo"
 
 msgctxt "#30032"
 msgid "Change video settings."
-msgstr ""
+msgstr "Cambia los ajustes de vídeo."
 
 msgctxt "#30033"
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgctxt "#30034"
 msgid "Change audio settings."
-msgstr ""
+msgstr "Cambia los ajustes de audio."
 
 msgctxt "#30035"
 msgid "Choose the type of noise that will be used as microphone input."
-msgstr ""
+msgstr "Elige el tipo de ruido que se usa como entrada de micrófono."
 
 msgctxt "#30036"
 msgid "Screen"
-msgstr ""
+msgstr "Pantalla"
 
 msgctxt "#30037"
 msgid "Change screen settings."
-msgstr ""
+msgstr "Cambia los ajustes de pantalla."
 
 msgctxt "#30038"
 msgid "Choose mode for interactions with the touch screen."
-msgstr ""
+msgstr "Elige el modo de interacción con la pantalla táctil."
 
 msgctxt "#30039"
 msgid "Choose if the 'Swap screens' button should work on press or on hold."
-msgstr ""
+msgstr "Elige si el botón 'Intercambiar pantallas' funciona al pulsarlo o al mantenerlo pulsado."
 
 msgctxt "#30040"
 msgid "Choose how many screens should be displayed and how they should be displayed."
-msgstr ""
+msgstr "Elige cuántas pantallas se muestran y cómo se muestran."
 
 msgctxt "#30041"
 msgid "Choose how large the gap between the 2 screens should be."
-msgstr ""
+msgstr "Elige el tamaño de la separación entre las 2 pantallas."
 
 msgctxt "#30042"
 msgid "Choose the position of the small screen when using a 'hybrid' mode, or if it should show both screens."
-msgstr ""
+msgstr "Elige la posición de la pantalla pequeña al usar un modo 'híbrido', o si se muestran ambas pantallas."
 
 msgctxt "#30043"
 msgid "CPU Emulation"
-msgstr ""
+msgstr "Emulación de CPU"
 
 msgctxt "#30044"
 msgid "Change CPU emulation settings."
-msgstr ""
+msgstr "Cambia los ajustes de emulación de la CPU."
 
 msgctxt "#30045"
 msgid "Linear"
-msgstr ""
+msgstr "Lineal"
 
 msgctxt "#30046"
 msgid "Cosine"
-msgstr ""
+msgstr "Coseno"
 
 msgctxt "#30047"
 msgid "Cubic"
-msgstr ""
+msgstr "Cúbica"
 
 msgctxt "#30048"
 msgid "Mouse"
-msgstr ""
+msgstr "Ratón"
 
 msgctxt "#30049"
 msgid "Touch"
-msgstr ""
+msgstr "Táctil"
 
 msgctxt "#30050"
 msgid "Joystick"
-msgstr ""
+msgstr "Joystick"
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"
